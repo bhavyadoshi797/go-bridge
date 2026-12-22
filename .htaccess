@@ -1,0 +1,4 @@
+Header set X-Robots-Tag "noindex, nofollow"
+Header set X-Content-Type-Options "nosniff"
+Header set Referrer-Policy "no-referrer"
+Options -Indexes
